@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My HTML Milestone Project</title>
+  <link rel="stylesheet" href="stylesheets/styles.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+
+
+  <header class="header">
+    <a href="index.html">
+      <img class="logo" src="https://images.pexels.com/photos/41281350/pexels-photo-41281350.png" alt="Solar System Data Logo" width="90">
+    </a>
+
+    <hr>
+
+    <h1 class="main-heading">Explore Our Solar System Through Data</h1>
+    <p>Understand the planets not just by name, but by measurable facts. From size and mass to gravity and density, this page breaks down the solar system in a clear, data-driven way.</p>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#explore">Explore the Data</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <hr>
+
+
+  <main>
+    <div class="container">
+
+      <!-- Video Section -->
+
+      <section class="video-section" aria-labelledby="video-heading">
+        <h2 id="video-heading">How Planetary Data Helps Us Understand Space</h2>
+        <p>Planetary science goes beyond images. Comparing <strong>mass</strong>, <strong>diameter</strong>, <strong>gravity</strong>, and <strong>density</strong>, we gain insight into how planets form, behave, and interact within the solar system.</p>
+        <video controls autoplay muted loop width="640" >
+          <source src="https://www.pexels.com/download/video/856356/" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </section>
+
+      <hr>
+
+      <!-- Image Section -->
+
+      <section class="image-section" aria-labelledby="image-heading">
+        <h2 id="image-heading">Visualizing the Differences Between Planets</h2>
+        <p>Each planet in our solar system has unique physical characteristics. Visual comparison helps highlight how vastly different terrestrial planets are from gas giants and ice giants.</p>
+        <figure>
+          <img src="https://images.openai.com/static-rsc-4/E_P50kESIcc9j7YZ5Ez9Aca7wAUr4CzO-zFMIJbAG3hguBSzjkEoCGuII87M_XnnzN-Bx5Ii4VZNfXayrMZWYE_51XVRq0Q2kelmbrORIUCBu_u3GonXG2xqhWEIZQUrx9eHdHkcEJ_vDdovBzMAKo_OwKnq78XsF-tloxPVrOad-StDg0mR-QYNTABjyJ6m?purpose=fullsize" alt="Radar map image of Venus" width="500">
+          <figcaption>From Mercury to Neptune, each planet has its own story told through data.</figcaption>
+        </figure>
+      </section>
+      <hr>
+
+      <!-- Table Section -->
+
+
+      <section class="table-section" id="explore" aria-labelledby="table-heading">
+        <h2 id="table-heading">Planetary Facts at a Glance</h2>
+        <p>Below is a comparison table of major planets in our solar system. The data highlights key physical properties used by astronomers and researchers worldwide.</p>
+        <table border="1" cellpadding="5" cellspacing="0">
+          <caption>Data about the planets of our solar system (Planetary facts taken from NASA)</caption>
+          <thead>
+            <tr>
+              <th colspan="2"></th>
+              <th scope="col">Name</th>
+              <th scope="col">Mass (10<sup>24</sup> kg)</th>
+              <th scope="col">Diameter (km)</th>
+              <th scope="col">Density (kg/m<sup>3</sup>)</th>
+              <th scope="col">Gravity (m/s<sup>2</sup>)</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th rowspan="4" scope="rowgroup" colspan="2">Terrestrial Planets</th>
+              <td>Mercury</td>
+              <td>0.330</td>
+              <td>4,879</td>
+              <td>5427</td>
+              <td>3.7</td>
+            </tr>
+            <tr>
+              <td>Venus</td>
+              <td>4.87</td>
+              <td>12,104</td>
+              <td>5243</td>
+              <td>8.9</td>
+            </tr>
+            <tr>
+              <td>Earth</td>
+              <td>5.97</td>
+              <td>12,742</td>
+              <td>5514</td>
+              <td>9.8</td>
+            </tr>
+            <tr>
+              <td>Mars</td>
+              <td>0.642</td>
+              <td>6,779</td>
+              <td>3933</td>
+              <td>3.7</td>
+            </tr>
+            <tr>
+              <th rowspan="4" scope="rowgroup">Jovian Planets</th>
+              <th rowspan="2" scope="rowgroup">Gas Giants</th>
+              <td>Jupiter</td>
+              <td>1898</td>
+              <td>139,820</td>
+              <td>1326</td>
+              <td>24.8</td>
+            </tr>
+            <tr>
+              <td>Saturn</td>
+              <td>568</td>
+              <td>116,460</td>
+              <td>687</td>
+              <td>10.4</td>
+            </tr>
+            <tr>
+              <th rowspan="2" scope="rowgroup">Ice Giants</th>
+              <td>Uranus</td>
+              <td>86.8</td>
+              <td>50,724</td>
+              <td>1271</td>
+              <td>8.9</td>
+            </tr>
+            <tr>
+              <td>Neptune</td>
+              <td>102</td>
+              <td>49,244</td>
+              <td>1638</td>
+              <td>11.0</td>
+            </tr>
+            <tr>
+              <th colspan="2" scope="row">Dwarf Planets</th>
+              <td>Pluto</td>
+              <td>0.0146</td>
+              <td>2,377</td>
+              <td>2050</td>
+              <td>0.6</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <hr>
+
+      <!-- Contact Form Section -->
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Have Questions About Planetary Science?</h2>
+        <p>Interested in learning more about space, astronomy, or how planetary data is collected and analyzed? Reach out and we'll get back to you.</p>
+        <form action="/submit" method="post">
+          <div class="form-group">
+            <label for="name">Full Name*</label><br>
+            <input type="text" id="name" name="name" required placeholder="Full Name" maxlength="20" minlength="10">
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address*</label><br>
+            <input type="email" id="email" name="email" required placeholder="example@example.com">
+          </div>
+          
+          <div class="form-group">
+            <label for="city">City*</label><br>
+            <select id="city" name="city" required>
+              <option value="">Choose city</option>
+              <option value="ikeja">Ikeja</option>
+              <option value="ifako">Ifako</option>
+              <option value="epe">Epe</option>
+              <option value="badagry">Badagry</option>
+              <option value="lekki">Lekki</option>
+              <option value="apapa">Apapa</option>
+              <option value="ikorodu">Ikorodu</option>
+              <option value="lagos-island">Lagos Island</option>
+              <option value="yaba">Yaba</option>
+              <option value="surulere">Surulere</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="number">Phone Number*</label><br>
+            <input type="tel" id="number" pattern="[0-9]{11}" name="number" required placeholder="e.g., 08012345678" title="Please enter an 11-digit phone number">
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Your Message*</label><br>
+            <textarea id="message" name="message" required rows="2" cols="20" placeholder="Enter your message" maxlength="100"></textarea>
+            <small>Maximum 100 characters</small>
+          </div><br>
+          
+          <fieldset>
+            <legend>How should we contact you?</legend>
+            <input type="radio" id="contact-email" name="contact-method" value="email" required>
+            <label for="contact-email">Email</label>
+            <input type="radio" id="contact-phone" name="contact-method" value="phone">
+            <label for="contact-phone">Phone</label>
+            <input type="radio" id="contact-both" name="contact-method" value="both">
+            <label for="contact-both">Both</label>
+          </fieldset><br>
+          
+          <fieldset>
+            <legend>How did you hear about us?</legend>
+            <input type="checkbox" id="friend" name="referral" value="friend">
+            <label for="friend">Friend</label>
+            <input type="checkbox" id="ts-academy" name="referral" value="ts-academy" >
+            <label for="ts-academy">TS Academy</label>
+            <input type="checkbox" id="others" name="referral" value="others">
+            <label for="others">Others</label>
+          </fieldset><br>
+          
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+      <hr>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <h2>About</h2>
+    <ul>
+      <li><a href="#explore">Planetary Facts</a></li>
+      <li><a href="#">Gallery</a></li>
+      <li><a href="#">World Records</a></li>
+      <li><a href="#">Guides</a></li>
+    </ul>
+    <hr>
+
+    <p>&copy; 2026 Joshua Sandy. Design by Joshua. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms of Service</a>
+    </p>
+
+  </footer>
+</body>
+</html>

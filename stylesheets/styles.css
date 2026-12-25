@@ -1,0 +1,280 @@
+:root {
+  --navy: #071426;
+  --blue: #1d4ed8;
+  --sky: #38bdf8;
+  --paper: #f8fafc;
+  --white: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --line: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--paper);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.header,
+main {
+  width: min(1100px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.header {
+  padding-top: 24px;
+  text-align: center;
+}
+
+.logo {
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+}
+
+.header hr,
+main hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 32px 0;
+}
+
+.main-heading {
+  max-width: 800px;
+  margin: 24px auto 12px;
+  color: var(--navy);
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.12;
+  text-align: center;
+}
+
+.header > p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  color: var(--blue);
+  background: var(--white);
+  border: 1px solid #bfdbfe;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--white);
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+section {
+  padding: 36px;
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+}
+
+section h2 {
+  margin-top: 0;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+section > p {
+  color: var(--muted);
+  text-align: left;
+  align-items: Center;
+}
+
+figure {
+  margin: 24px 0 0;
+}
+
+figure img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.table-section {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  margin-top: 24px;
+  border-collapse: collapse;
+  background: var(--white);
+  font-size: 0.95rem;
+}
+
+caption {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+thead th {
+  color: var(--white);
+  background: var(--navy);
+}
+
+tbody th {
+  color: #1e3a8a;
+  background: #eff6ff;
+}
+
+tbody tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.contact-section form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  max-width: 760px;
+  margin-top: 24px;
+}
+
+.contact-section label,
+.contact-section legend {
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--white);
+  font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid rgba(56, 189, 248, 0.25);
+  border-color: var(--sky);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.contact-section form > label,
+.contact-section form > input,
+.contact-section form > select,
+.contact-section form > textarea,
+.contact-section form > p,
+.contact-section form > fieldset,
+.contact-section form > button {
+  grid-column: 1 / -1;
+}
+
+.contact-section form > label {
+  margin-bottom: -8px;
+}
+
+fieldset {
+  margin: 8px 0 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+fieldset input {
+  width: auto;
+  margin-left: 12px;
+}
+
+fieldset label {
+  margin-right: 10px;
+  font-weight: 400;
+}
+
+button {
+  justify-self: start;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--white);
+  background: var(--blue);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+@media (max-width: 700px) {
+  .header,
+  main {
+    width: min(100% - 20px, 1100px);
+  }
+
+  section {
+    padding: 24px 16px;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav a {
+    width: 100%;
+  }
+
+  table {
+    min-width: 760px;
+  }
+
+  fieldset input,
+  fieldset label {
+    display: inline-block;
+  }
+}
